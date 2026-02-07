@@ -12,7 +12,7 @@ This document provides a detailed breakdown of the High-Performance Multi-Thread
 
 ## Overview
 
-This project is a **FAANG-level** high-performance chat server built for Windows using:
+This project is a  high-performance chat server built for Windows using:
 - **I/O Completion Ports (IOCP)** for asynchronous networking
 - **Lock-Free Data Structures** for zero-contention concurrency
 - **Custom Thread Pool** for efficient task processing
